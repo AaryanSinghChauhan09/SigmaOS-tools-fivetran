@@ -100,7 +100,10 @@ mod fivetran_extra_tests {
         let mut f1 = HashMap::new();
         f1.insert("id".into(), "1".into());
         f1.insert("type".into(), "click".into());
-        let records = vec![FivetranRecord { id: "e1".into(), fields: f1 }];
+        let records = vec![FivetranRecord {
+            id: "e1".into(),
+            fields: f1,
+        }];
         // Act
         let result = connector.sync_batch(records);
         // Assert
