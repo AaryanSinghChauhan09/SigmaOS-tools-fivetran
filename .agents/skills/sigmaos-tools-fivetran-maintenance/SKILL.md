@@ -1,6 +1,6 @@
 ---
 name: sigmaos-tools-fivetran-maintenance
-description: Maintain SigmaOS-tools-fivetran (system): SigmaOS Tools Fivetran - Connector schema validation and sync engine
+description: "Maintain SigmaOS-tools-fivetran (system): SigmaOS Tools Fivetran - Connector schema validation and sync engine"
 ---
 
 # SigmaOS-tools-fivetran Maintenance & Parity Skill
