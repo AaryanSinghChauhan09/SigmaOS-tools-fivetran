@@ -7,7 +7,7 @@ description = "SigmaOS Tools Fivetran - Connector schema validation and sync eng
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-tools-fivetran"]
 depends_on = []
 
 [maturity]
