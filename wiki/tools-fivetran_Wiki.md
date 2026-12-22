@@ -4,7 +4,7 @@ SigmaOS Tools Fivetran - Connector schema validation and sync engine
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-tools-fivetran`
 - **Maturity:** Implemented
 - **Language:** rust
 
