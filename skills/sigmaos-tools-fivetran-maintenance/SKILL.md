@@ -13,7 +13,7 @@ Use this skill whenever modifying `SigmaOS-tools-fivetran` code, tests, manifest
 |-------|-------|
 | **Name** | `SigmaOS-tools-fivetran` |
 | **Kebab** | `tools-fivetran` |
-| **Description** | SigmaOS Tools Fivetran - Connector schema validation and sync engine |
+| **Description** | Connector schema validation and sync engine |
 | **Version** | 0.1.0 |
 | **Kind** | component |
 | **Category** | Utilities |

@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** SigmaOS Tools Fivetran - Connector schema validation and sync engine
+- **Description:** Connector schema validation and sync engine
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-tools-fivetran` · Version `0.1.0` · Kind `component` · Category `Components`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No

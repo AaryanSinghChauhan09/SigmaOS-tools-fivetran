@@ -1,6 +1,6 @@
 # SigmaOS-tools-fivetran Component Wiki
 
-SigmaOS Tools Fivetran - Connector schema validation and sync engine
+Connector schema validation and sync engine
 
 ## Component contract
 

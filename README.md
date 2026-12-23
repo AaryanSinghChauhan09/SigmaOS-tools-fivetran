@@ -1,6 +1,6 @@
 # SigmaOS-tools-fivetran
 
-- **Description:** SigmaOS Tools Fivetran - Connector schema validation and sync engine
+- **Description:** Connector schema validation and sync engine
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~215 non-empty LOC
 - **Tests:** `tests/` present
